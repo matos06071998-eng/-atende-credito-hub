@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: atende-credito-hub
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: ATENDE_API_KEY
+        sync: false
